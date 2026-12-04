@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mentor de Carreiras: descubra áreas profissionais que combinam com seus interesses e habilidades.">
+  <title>Mentor de Carreiras | Descubra seu caminho</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="brand"><div class="brand-mark">✦</div><span>Mentor de Carreiras</span></div>
+      <div class="tag">ORIENTAÇÃO PROFISSIONAL</div>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow">Seu futuro começa com autoconhecimento</div>
+      <h1>Encontre caminhos que combinam com você.</h1>
+      <p>Responda a algumas perguntas sobre seus interesses, habilidades e objetivos. Ao final, você receberá sugestões de profissões e informações para começar a explorá-las.</p>
+    </section>
+
+    <section class="card" id="quiz">
+      <div class="topline"><span id="stepLabel">Pergunta 1 de 6</span><span id="stepPercent">17%</span></div>
+      <div class="progress"><span id="progressBar"></span></div>
+      <h2 id="questionTitle"></h2>
+      <p class="hint" id="questionHint"></p>
+      <div class="options" id="options"></div>
+      <div class="error" id="error" aria-live="polite"></div>
+      <div class="actions">
+        <button class="secondary" id="backBtn" type="button" disabled>Voltar</button>
+        <button class="primary" id="nextBtn" type="button" disabled>Próxima</button>
+      </div>
+    </section>
+
+    <section class="card hidden" id="results">
+      <div class="eyebrow">Seu resultado</div>
+      <h2>Estas áreas podem combinar com você.</h2>
+      <p class="result-intro">As sugestões abaixo são um ponto de partida, não uma decisão definitiva. Pesquise, converse com profissionais e conheça a rotina de cada carreira.</p>
+      <div class="profile" id="profile"></div>
+      <div id="careerList"></div>
+      <p class="note">Observação: o resultado é gerado por regras simples de compatibilidade com base nas suas respostas. Ele não substitui orientação profissional, pesquisa sobre cursos ou experiências práticas.</p>
+      <div class="actions">
+        <button class="secondary" id="restartBtn" type="button">Refazer teste</button>
+        <button class="primary" id="printBtn" type="button">Salvar resultado / Imprimir</button>
+      </div>
+    </section>
+    <footer>Projeto escolar • Programação com IA: construindo um mentor de carreiras</footer>
+  </main>
+  <script src="script.js" defer></script>
+</body>
+</html>
